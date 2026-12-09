@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Bulkhead Studio</title>
+  <desc id="banner-desc">Bulkhead Studio — Watertight native Apple apps · Apple Health is the kernel</desc>
+  <defs>
+    <linearGradient id="surface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11151B"/>
+      <stop offset="100%" stop-color="#090C10"/>
+    </linearGradient>
+    <radialGradient id="aura" gradientUnits="userSpaceOnUse" cx="1040" cy="160" r="230">
+      <stop offset="0%" stop-color="#5AC89B" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#3F9972" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3F9972" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seal-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECEFF4"/>
+      <stop offset="100%" stop-color="#B9C2CE"/>
+    </linearGradient>
+    <mask id="seal-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="white"/>
+      <!-- Clean vertical bulkhead gap -->
+      <rect x="488" y="180" width="48" height="664" fill="black"/>
+      <!-- Precision circular center aperture -->
+      <circle cx="512" cy="512" r="96" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- Deep obsidian surface with subtle border and restrained emerald aura -->
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="18" fill="url(#surface)" stroke="#252A35" stroke-width="1"/>
+  <rect x="1" y="1" width="1278" height="318" rx="17.5" fill="url(#aura)"/>
+
+  <!-- Left: wordmark and subtitle -->
+  <g transform="translate(88 0)">
+    <text x="-3" y="160" fill="#ECEFF4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', sans-serif" font-size="76" font-weight="700" letter-spacing="-2.4">Bulkhead Studio</text>
+    <text x="1" y="208" fill="#94A0B2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="400" letter-spacing="-0.1">Watertight native Apple apps<tspan fill="#5AC89B" dx="9">·</tspan><tspan dx="9">Apple Health is the kernel</tspan></text>
+  </g>
+
+  <!-- Right: canonical Watertight Seal mark from assets/bulkhead-icon.svg (~148px) -->
+  <g transform="translate(1040 160) scale(0.280303) translate(-512 -512)">
+    <!-- Chamfered twin watertight compartments -->
+    <path d="M 320 248 H 704 L 776 320 V 704 L 704 776 H 320 L 248 704 V 320 Z" fill="url(#seal-metal)" mask="url(#seal-cut)"/>
+    <!-- Solid locking core inside the negative-space seal -->
+    <circle cx="512" cy="512" r="46" fill="#ECEFF4"/>
+  </g>
+</svg>

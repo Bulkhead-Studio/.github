@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/bulkhead-icon.svg" width="84" alt="Bulkhead Studio" />
+  <img src="../assets/bulkhead-studio-banner.svg" width="820" alt="Bulkhead Studio — Watertight native Apple apps · Apple Health is the kernel" />
 </p>
 
 <h2 align="center">Bulkhead Studio</h2>
